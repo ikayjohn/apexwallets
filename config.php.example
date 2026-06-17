@@ -1,0 +1,20 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'db' => [
+        'dsn' => 'sqlite:' . __DIR__ . '/database/cryptowallet.sqlite',
+        'username' => null,
+        'password' => null,
+        // MySQL example:
+        // 'dsn' => 'mysql:host=127.0.0.1;port=3307;dbname=cryptowallet;charset=utf8mb4',
+        // 'username' => 'root',
+        // 'password' => '',
+    ],
+    'crypto_api' => [
+        'provider' => 'freecryptoapi',
+        'base_url' => 'https://api.freecryptoapi.com/v1',
+        'api_key' => 'your_freecryptoapi_key',
+    ],
+];
